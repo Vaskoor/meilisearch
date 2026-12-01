@@ -894,7 +894,7 @@ pub enum InnerDocOp<'pl> {
 }
 
 /// Represents an offset where a document lives
-/// in an mmapped grenad reader file.
+/// in a mmapped grenad reader file.
 #[derive(Clone)]
 pub struct DocumentOffset<'pl> {
     /// The mmapped payload files.

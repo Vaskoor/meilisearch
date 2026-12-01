@@ -295,8 +295,8 @@ impl Interned<QueryTerm> {
         let self_mut = ctx.term_interner.get_mut(self);
 
         // Only add the split words to the derivations if:
-        // 1. the term is neither an ngram nor a phrase; OR
-        // 2. the term is an ngram, but the split words are different from the ngram's component words
+        // 1. the term is neither a ngram nor a phrase; OR
+        // 2. the term is a ngram, but the split words are different from the ngram's component words
         let split_words = if let Some((ngram_words, split_words)) =
             self_mut.ngram_words.as_ref().zip(split_words.as_ref())
         {

@@ -19,7 +19,7 @@ pub enum AscDescError {
     GeoError(BadGeoError),
     #[error("Invalid syntax for the asc/desc parameter: expected expression ending by `:asc` or `:desc`, found `{name}`.")]
     InvalidSyntax { name: String },
-    #[error("`{name}` is a reserved keyword and thus can't be used as a asc/desc rule.")]
+    #[error("`{name}` is a reserved keyword and thus can't be used as an asc/desc rule.")]
     ReservedKeyword { name: String },
 }
 
@@ -157,7 +157,7 @@ impl FromStr for AscDesc {
 pub enum SortError {
     #[error(transparent)]
     ParseGeoError { error: BadGeoError },
-    #[error("Invalid syntax for the geo parameter: expected expression formated like \
+    #[error("Invalid syntax for the geo parameter: expected expression formatted like \
                     `_geoPoint(latitude, longitude)` and ending by `:asc` or `:desc`, found `{name}`.")]
     BadGeoPointUsage { name: String },
     #[error("Invalid syntax for the sort parameter: expected expression ending by `:asc` or `:desc`, found `{name}`.")]
